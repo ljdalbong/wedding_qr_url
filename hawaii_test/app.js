@@ -125,7 +125,7 @@ if(t.dataset.docDelete){delDoc(t.dataset.docDelete).catch(problem);return}
 if(t.id==="closeModal")closeModal();
 });
 $("#overlay").addEventListener("click",e=>{if(e.target.classList.contains("overlay-shade"))closeModal()});
-document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#overlay").hidden)closeModal()});
+document.addEventListener("keydown",e=>{if(e.key==="Escape"&&!$("#overlay").hidden)closeModal();if(e.key==="Enter"&&e.target.id==="guidePassword"){e.preventDefault();openGuide().catch(problem)}if(e.key==="Enter"&&e.target.id==="vaultPassword"){e.preventDefault();unlock().catch(problem)}});
 document.addEventListener("change",e=>{
 if(e.target.id==="planDayFilter"){planDayFilter=e.target.value;render();return}if(e.target.id==="planStatusFilter"){planStatusFilter=e.target.value;render();return}if(e.target.dataset.pack){if(!requirePersonal())return;checks[e.target.dataset.pack]=e.target.checked;save("check",checks);render();return}
 if(e.target.id==="islandSelect"){island=e.target.value;region="";render();return}
