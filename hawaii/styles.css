@@ -20,3 +20,6 @@
 
 /* 한글 발음은 영문 원문 바로 밑에 표시하고 장소별 안내는 기존 카드 디자인 유지 */
 .pronunciation{font-weight:700;color:#215e4e;line-height:1.55;overflow-wrap:anywhere}.section details,.info-card details{margin:8px 0}.section summary{cursor:pointer;padding:10px 0;font-weight:700}
+
+/* 생산 운영 추가: 단순 방문 버튼, 일차 추천, 로그인 기억 및 문화 카드 */
+.remember-row{display:flex;gap:8px;align-items:center;grid-column:1/-1}.remember-row input{width:auto;min-width:20px;height:20px}.trip-banner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;background:#eaf3ed;padding:14px;border-radius:12px;margin:12px 0}.trip-banner strong{font-size:1.3rem}.trip-banner p{margin:4px 0}.rec-item{border-top:1px solid #d7e4dd;padding:12px 0;display:grid;gap:5px}.rec-item small{color:#52665a}.visited-button{font-weight:700;border-color:#33735f;color:#215e4e}.culture-detail{margin:12px 0}.culture-detail summary{cursor:pointer;font-weight:700}
