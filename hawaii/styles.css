@@ -54,3 +54,6 @@
   .split-actions{grid-template-columns:minmax(0,1fr)}.card-snippet{display:-webkit-box;-webkit-line-clamp:2}
   .mobile-nav button{font-size:9.5px}.mobile-nav{padding-left:3px;padding-right:3px}
 }
+
+/* production14: shop category tabs reuse the existing mobile wrapping and cards. */
+[data-shop-filter]{white-space:nowrap;flex:0 0 auto}
