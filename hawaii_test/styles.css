@@ -11,3 +11,6 @@
 
 /* 신규 지역·일정 화면: 원본 디자인과 모바일 폭 유지 */
 .filterbar{flex-wrap:wrap}.filterbar>*{min-width:0;max-width:100%}.fixed-item p{overflow-wrap:anywhere}.fixed-item .actions button{min-height:38px}
+
+/* 주제별 검색 결과와 권역 연결: 기존 카드 디자인 유지 */
+.region-links{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:9px 0}.region-links span{flex-basis:100%;font-size:.82rem;font-weight:700;color:var(--muted,#53655e)}.region-links .small-btn{font-size:.77rem;padding:6px 8px;min-height:32px}.search-intro{white-space:pre-line;overflow-wrap:anywhere}.search-hit h3{margin-bottom:5px}.tabline{overflow-x:auto;scrollbar-width:thin}.tabline button{flex-shrink:0}.search-hit .region-links{border-top:1px solid #e3e9e5;padding-top:8px}
