@@ -8,3 +8,6 @@
 
 /* 기존 디자인 토큰 유지, 추가 양식과 버튼의 좁은 모바일 화면 대응 */
 [hidden]{display:none!important}.field select[multiple]{width:100%;min-height:110px}.fixed-item .actions{flex-wrap:wrap;gap:6px}.gallery-form input,.gallery-form select,.gallery-form textarea{min-width:0;max-width:100%;box-sizing:border-box}.fixed-item{overflow-wrap:anywhere}.modal .actions{flex-wrap:wrap}
+
+/* 신규 지역·일정 화면: 원본 디자인과 모바일 폭 유지 */
+.filterbar{flex-wrap:wrap}.filterbar>*{min-width:0;max-width:100%}.fixed-item p{overflow-wrap:anywhere}.fixed-item .actions button{min-height:38px}
