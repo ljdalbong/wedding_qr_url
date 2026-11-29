@@ -57,3 +57,6 @@
 
 /* production14: shop category tabs reuse the existing mobile wrapping and cards. */
 [data-shop-filter]{white-space:nowrap;flex:0 0 auto}
+
+/* production16: regional quick menu and contextual navigation; no private data in URL. */
+.context-nav{display:flex;flex-wrap:wrap;align-items:center;gap:7px;margin:0 0 14px;padding:8px 0;border-bottom:1px solid var(--line)}.context-nav .small-btn{white-space:nowrap;min-height:38px}.scope-label{flex-basis:100%;font-size:12px;font-weight:700;color:var(--forest);word-break:keep-all}.regional-quick{margin:14px 0 22px}.regional-quick .split-actions{margin:12px 0 0}.modal-back{margin-bottom:10px}.regional-quick .quick{word-break:keep-all;overflow-wrap:anywhere}
