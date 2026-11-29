@@ -14,3 +14,6 @@
 
 /* 주제별 검색 결과와 권역 연결: 기존 카드 디자인 유지 */
 .region-links{display:flex;align-items:center;gap:6px;flex-wrap:wrap;margin:9px 0}.region-links span{flex-basis:100%;font-size:.82rem;font-weight:700;color:var(--muted,#53655e)}.region-links .small-btn{font-size:.77rem;padding:6px 8px;min-height:32px}.search-intro{white-space:pre-line;overflow-wrap:anywhere}.search-hit h3{margin-bottom:5px}.tabline{overflow-x:auto;scrollbar-width:thin}.tabline button{flex-shrink:0}.search-hit .region-links{border-top:1px solid #e3e9e5;padding-top:8px}
+
+/* 검색·복사·영어 회화: 모바일에서 버튼과 문장이 줄바꿈되도록 유지합니다. */
+.copy-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}.copy-row a{text-decoration:none}.phrase{padding:12px;margin:8px 0;border:1px solid #dfe6e1;border-radius:10px}.phrase h3{font-size:1rem;overflow-wrap:anywhere}.phrase p{margin:6px 0}.phrase .small-btn{margin:4px 5px 0 0}.phrase.hear{background:#f5f7fa}.phrase.say{background:#f4f8f3}
