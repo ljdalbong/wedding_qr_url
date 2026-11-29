@@ -23,3 +23,34 @@
 
 /* 생산 운영 추가: 단순 방문 버튼, 일차 추천, 로그인 기억 및 문화 카드 */
 .remember-row{display:flex;gap:8px;align-items:center;grid-column:1/-1}.remember-row input{width:auto;min-width:20px;height:20px}.trip-banner{display:flex;flex-wrap:wrap;align-items:center;justify-content:space-between;gap:10px;background:#eaf3ed;padding:14px;border-radius:12px;margin:12px 0}.trip-banner strong{font-size:1.3rem}.trip-banner p{margin:4px 0}.rec-item{border-top:1px solid #d7e4dd;padding:12px 0;display:grid;gap:5px}.rec-item small{color:#52665a}.visited-button{font-weight:700;border-color:#33735f;color:#215e4e}.culture-detail{margin:12px 0}.culture-detail summary{cursor:pointer;font-weight:700}
+
+/* production13: 모바일 버튼의 단어 중간 줄바꿈과 가로 넘침 방지. 기존 색상·기능 유지. */
+.intro-card>div,.trip-banner>div:first-child{flex:1 1 0;min-width:0}
+.intro-card>.btn{flex:0 0 auto;white-space:nowrap;max-width:100%}
+.btn,.small-btn,.quick,.badge,.label,.heading h2,.card-title,.card-meta,.card-snippet,.info-card h3,.info-card p,.fixed-item h3,.fixed-item p,.rec-item strong,.rec-item small,.intro-card strong,.intro-card p,.trip-banner p{word-break:keep-all;overflow-wrap:anywhere}
+.btn,.small-btn,.quick{max-width:100%;line-height:1.4;text-align:center}
+.actions,.card-bottom,.info-card .footrow{flex-wrap:wrap;min-width:0}
+.actions>.btn,.actions>.small-btn,.card-bottom>.small-btn,.copy-row>.small-btn,.region-links>.small-btn{flex:0 0 auto}
+.card-bottom>.heart{flex:0 0 32px}.quick{min-width:0;text-align:left}.quick>span{flex-shrink:0}
+.tabline{max-width:100%;overscroll-behavior-x:contain}.tabline button{flex:0 0 auto;white-space:nowrap}
+.card-body,.info-card,.fixed-item,.gallery-form>*,.modal dd{min-width:0}.modal dd{overflow-wrap:anywhere}
+@media(max-width:700px){
+  .intro-card{gap:12px}.intro-card>.btn{min-width:max-content;padding:10px 14px}
+  .intro-card strong{font-size:14px}.intro-card p{font-size:12px;line-height:1.55}
+  .trip-banner{align-items:flex-start;gap:10px}.trip-banner>div:first-child{flex:1 1 100%}.trip-banner>.actions{width:100%}
+  .btn,.quick{min-height:44px}.small-btn,.region-links .small-btn{min-height:36px;padding:7px 9px;font-size:12px}
+  .card-meta,.card-snippet{font-size:12px;line-height:1.55}.card-title{font-size:14px}.info-card p{font-size:13px}
+  .card-grid:has(.copy-row){grid-template-columns:repeat(2,minmax(0,1fr))}.split-actions{grid-template-columns:repeat(2,minmax(0,1fr))}
+  .mobile-nav button{white-space:nowrap;line-height:1.25;font-size:10px;min-height:44px}.mobile-nav button span{line-height:1.2}
+  .top-search input{font-size:16px;padding-right:32px}.top-search input::placeholder{font-size:13px}
+}
+@media(max-width:420px){
+  /* 정보와 조작 버튼이 많은 장소 카드는 한 열, 지역 카드 두 열 유지. */
+  .card-grid:has(.copy-row){grid-template-columns:minmax(0,1fr)}
+  .card-grid:has(.copy-row) .card-image{height:130px}
+}
+@media(max-width:365px){
+  .intro-card{flex-wrap:wrap}.intro-card>div{flex-basis:100%}.intro-card>.btn{width:100%}
+  .split-actions{grid-template-columns:minmax(0,1fr)}.card-snippet{display:-webkit-box;-webkit-line-clamp:2}
+  .mobile-nav button{font-size:9.5px}.mobile-nav{padding-left:3px;padding-right:3px}
+}
