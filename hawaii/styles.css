@@ -63,3 +63,10 @@
 
 /* production18: compact region identity and editable hashtag chips. */
 .tag-chips{display:flex;flex-wrap:wrap;gap:5px;margin:8px 0}.tag-chip{border:1px solid #ceded4;background:#edf4ef;color:#235344;border-radius:18px;padding:6px 9px;font:600 12px system-ui;max-width:100%;overflow-wrap:anywhere;cursor:pointer}.tag-more{font-size:12px;align-self:center}.hit-location{display:flex;flex-wrap:wrap;gap:5px;margin:7px 0}.hit-location .small-btn{color:#174d3f;font-weight:700;text-align:left;word-break:keep-all}.search-scope{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:8px;margin:12px 0}.search-scope label{min-width:0;font-size:12px;font-weight:700}.search-scope select{width:100%;min-width:0;min-height:40px;font-size:14px}.related-tags{margin:10px 0}.related-tags strong{font-size:13px}#editTags{width:100%;box-sizing:border-box;min-height:140px;font-size:16px}
+
+/* P19: 공통 터치 규격 및 상세 팝업 독립 스크롤 */
+:root{--ui-touch:44px;--ui-radius:10px;--ui-gap:8px;--ui-font:13px}
+.btn,.small-btn,.quick,.nav-btn,.region-links .small-btn,.context-nav .small-btn,.tabline button{min-height:var(--ui-touch);border-radius:var(--ui-radius);padding:9px 12px;font-size:var(--ui-font);line-height:1.4;box-sizing:border-box;align-items:center;vertical-align:middle}
+.btn,.small-btn,.nav-btn{display:inline-flex;justify-content:center;gap:6px}.actions,.region-links,.context-nav{gap:var(--ui-gap)}
+.ui-icon{width:24px;height:24px;display:inline-block;vertical-align:middle}.mobile-nav button{min-height:56px;font-size:11px;gap:4px}.mobile-nav button span{display:flex;align-items:center;justify-content:center;height:24px}
+.overlay{padding:12px;overscroll-behavior:contain}.modal{display:flex;flex-direction:column;overflow:hidden;max-height:calc(100vh - 24px);max-height:calc(100dvh - 24px);min-height:0;padding:16px;touch-action:auto}.modal-close{position:static;float:none;align-self:flex-end;flex:0 0 44px;width:44px;height:44px;margin-bottom:4px}.modal #modalBody{min-height:0;flex:1 1 auto;overflow-y:auto;overflow-x:hidden;-webkit-overflow-scrolling:touch;overscroll-behavior:contain;touch-action:pan-y;padding:0 4px 12px}.modal h2{margin-right:0}
