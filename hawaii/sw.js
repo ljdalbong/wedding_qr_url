@@ -1,6 +1,6 @@
 /* /hawaii/ 전용 오프라인 캐시: 청첩장 루트에는 적용하지 않습니다. */
-const PREFIX="hawaii-honeymoon-";const CACHE=PREFIX+"production21";
-const SHELL=["./","./index.html","./styles.css?v=production21","./app.js?v=production21","./data.json"];
+const PREFIX="hawaii-honeymoon-";const CACHE=PREFIX+"production21r1";
+const SHELL=["./","./index.html","./styles.css?v=production21r1","./app.js?v=production21r1","./data.json"];
 // 설치 단계에서는 앱 자체 파일만 저장하며 외부 사진은 캐시하지 않습니다.
 self.addEventListener("install",e=>{e.waitUntil(caches.open(CACHE).then(c=>c.addAll(SHELL)).then(()=>self.skipWaiting()).catch(err=>console.warn("offline cache",err)))});
 // 갱신 시 과거 하와이 캐시만 삭제합니다. 다른 앱의 캐시는 유지합니다.
