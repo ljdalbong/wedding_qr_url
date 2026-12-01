@@ -138,3 +138,10 @@
 .p28-guide-controls .small-btn{width:100%;min-height:44px;font-size:13px}.p28-guide-controls .p28-lang-active{background:#174d3f;color:white}
 .p28-guide-text{font-size:15px;line-height:1.75;white-space:pre-wrap;overflow-wrap:anywhere}.p28-guide-player #tourStatus{font-size:12px;color:#53655e;margin:8px 0}
 .p28-guide-player details .btn{margin:4px}
+
+/* P29: 관련 정보 버튼 인접 배치 및 인접 쇼핑 기본 접힘. 기존 44px 터치 규격 유지. */
+.p29-related-actions{display:flex;flex-wrap:wrap;align-items:center;gap:6px;margin:6px 0}
+#modalBody .p29-related-actions .small-btn{margin:0;min-height:44px}
+.p29-nearby-shops>summary{display:list-item;list-style:disclosure-closed;cursor:pointer;min-height:44px;padding:12px 0;box-sizing:border-box}
+.p29-nearby-shops[open]>summary{list-style:disclosure-open}
+.p29-nearby-shops>summary::-webkit-details-marker{display:inline-block}
