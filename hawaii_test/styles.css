@@ -17,3 +17,6 @@
 
 /* 검색·복사·영어 회화: 모바일에서 버튼과 문장이 줄바꿈되도록 유지합니다. */
 .copy-row{display:flex;flex-wrap:wrap;gap:6px;align-items:center;margin:8px 0}.copy-row a{text-decoration:none}.phrase{padding:12px;margin:8px 0;border:1px solid #dfe6e1;border-radius:10px}.phrase h3{font-size:1rem;overflow-wrap:anywhere}.phrase p{margin:6px 0}.phrase .small-btn{margin:4px 5px 0 0}.phrase.hear{background:#f5f7fa}.phrase.say{background:#f4f8f3}
+
+/* 한글 발음은 영문 원문 바로 밑에 표시하고 장소별 안내는 기존 카드 디자인 유지 */
+.pronunciation{font-weight:700;color:#215e4e;line-height:1.55;overflow-wrap:anywhere}.section details,.info-card details{margin:8px 0}.section summary{cursor:pointer;padding:10px 0;font-weight:700}
