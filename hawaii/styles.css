@@ -85,3 +85,6 @@
 
 /* P23: 공통 정보는 결과 목록 위에 1회, 장소 고유 조작은 같은 크기의 2열. */
 .p22-card-actions{grid-template-columns:repeat(2,minmax(0,1fr))}.p23-weather-panel{margin:12px 0;padding:12px;border:1px solid var(--line);border-radius:12px;background:#edf4ef}.p23-weather-head{display:flex;align-items:baseline;justify-content:space-between;gap:8px;flex-wrap:wrap}.p23-weather-head strong{font-size:14px;color:#174d3f}.p23-weather-head span,.p23-weather-panel .p21-weather{font-size:12px;line-height:1.5;color:#53655e}.p23-weather-controls{display:grid;grid-template-columns:minmax(0,1fr) auto;gap:8px;margin:8px 0}.p23-weather-controls select{min-width:0;width:100%;min-height:44px;font-size:14px;border:1px solid var(--line);border-radius:10px;background:white;padding:6px 8px}.p23-weather-panel .p21-weather{margin:0;overflow-wrap:anywhere}.region-links .small-btn .ui-icon{width:16px;height:16px}.p22-card-actions .p21-weather{grid-column:1/-1}
+
+/* P23: 권역이 하나일 때 선택기 대신 고정 범위 표시. */
+.p23-single-region{display:flex;align-items:center;min-width:0;min-height:44px;font-size:14px;font-weight:700;overflow-wrap:anywhere}
