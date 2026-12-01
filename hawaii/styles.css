@@ -121,3 +121,12 @@
 #modalBody .p25-inline-actions .p24-inline-copy{width:44px;min-width:44px;height:44px;min-height:44px;padding:6px;background:transparent;color:#275348}
 #modalBody .p25-inline-actions .p26-copy-icon{width:18px;height:18px;flex:none}
 .p26-travel-after-detail{margin-top:10px}
+
+/* P27: 홈 날씨 제외, 날씨 행간 축소, 복사만 필드 옆, 나머지 조작은 독립 2열. */
+.p26-weather-panel .p26-weather-data{line-height:1.45;margin:2px 0 0}
+.p26-weather-panel .p25-weather-row{padding:4px 0}
+.p27-utility-grid{margin:0 0 10px}
+.p27-utility-grid .p21-weather{grid-column:1/-1;white-space:pre-line}
+#modalBody .p25-field-value{flex-wrap:nowrap;align-items:flex-start}
+#modalBody .p25-field-value>span{flex:1 1 0;min-width:0}
+#modalBody .p25-inline-actions{flex:0 0 44px}
