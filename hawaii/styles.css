@@ -114,3 +114,10 @@
 .p25-weather-panel .p23-weather-head{align-items:center}.p25-weather-refresh{min-height:44px;font-size:12px;padding:6px 9px;border-radius:9px}
 .p25-weather-row{border-top:1px solid var(--line);padding:6px 0}.p25-weather-row>strong{font-size:12px;color:#174d3f}.p25-weather-row .p21-weather{margin:3px 0 0;overflow-wrap:anywhere}.p25-weather-note{font-size:11px;color:#53655e;margin:4px 0 0}
 @media(max-width:360px){#modalBody .p25-detail-info{grid-template-columns:72px minmax(0,1fr);gap:6px}}
+
+/* P26: 날씨는 자동 표시되는 공통 정보, 복사 아이콘은 기존 44px 터치 크기를 유지. */
+.p26-weather-panel .p26-weather-data,.p25-inline-actions .p21-weather{white-space:pre-line;line-height:1.65;font-size:12px;margin:3px 0 0;overflow-wrap:anywhere}
+.p26-weather-panel .p25-weather-row{padding:5px 0}.p26-weather-panel .p25-weather-note{margin:3px 0 0}
+#modalBody .p25-inline-actions .p24-inline-copy{width:44px;min-width:44px;height:44px;min-height:44px;padding:6px;background:transparent;color:#275348}
+#modalBody .p25-inline-actions .p26-copy-icon{width:18px;height:18px;flex:none}
+.p26-travel-after-detail{margin-top:10px}
